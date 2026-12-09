@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Slot Time Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .sec-banner {
+            width: 75%;
+            max-width: 780px;
+            margin: 10px auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid #cbd5e1;
+            padding: 8px 14px;
+            background-color: #ffffff;
+        }
+        .sec-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-align: left;
+        }
+        .sec-logo {
+            width: 58px;
+            height: 58px;
+        }
+        .sec-title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sec-name {
+            color: #0b4f8a;
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+        .autonomous-badge {
+            background-color: #c8102e;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 3px 7px;
+            border-radius: 3px;
+        }
+        .sec-sub {
+            color: #0b4f8a;
+            font-size: 17px;
+            font-weight: 800;
+            margin: 2px 0;
+        }
+        .sec-aff {
+            color: #334155;
+            font-size: 11px;
+            margin: 0;
+        }
+        .tnea-box {
+            background-color: #163269;
+            color: #ffffff;
+            padding: 8px 14px;
+            text-align: center;
+        }
+        .tnea-label {
+            font-size: 11px;
+            font-weight: bold;
+            display: block;
+        }
+        .tnea-code {
+            font-size: 28px;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+        h3 {
+            margin: 8px 0;
+            font-size: 15px;
+        }
+        table {
+            width: 80%;
+            margin: 10px auto 20px auto;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        .header-row th {
+            background-color: #f7e600;
+            font-weight: bold;
+        }
+        .time-col {
+            background-color: #f7e600;
+            font-weight: bold;
+            width: 10%;
+        }
+        .slot-cell {
+            background-color: #19e6e6;
+            font-weight: 500;
+        }
+        .subject-table th {
+            background-color: #ffffff;
+            font-weight: bold;
+        }
+        .subject-table td:last-child {
+            text-align: left;
+            padding-left: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- கல்லூரி பேனர் (படம் டவுன்லோட் செய்யாமலேயே வரும்) -->
+    <div class="sec-banner">
+        <div class="sec-left">
+            <img src="https://saveetha.ac.in/wp-content/uploads/2024/03/sec-logo-01as.png" alt="SEC Logo" class="sec-logo" onerror="this.style.display='none'">
+            <div>
+                <div class="sec-title-row">
+                    <span class="sec-name">SAVEETHA</span>
+                    <span class="autonomous-badge">AUTONOMOUS</span>
+                </div>
+                <div class="sec-sub">ENGINEERING COLLEGE</div>
+                <div class="sec-aff">Approved by AICTE | Affiliated to Anna University</div>
+            </div>
+        </div>
+        <div class="tnea-box">
+            <span class="tnea-label">TNEA CODE</span>
+            <span class="tnea-code">1216</span>
+        </div>
+    </div>
+
+    <h3>       SLOT TIME TABLE        </h3>
+
+    <!-- மேலே உள்ள வாராந்திர அட்டவணை -->
+    <table>
+        <tr class="header-row">
+            <th>Day/Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+        <tr>
+            <td class="time-col">8-10</td>
+            <td class="slot-cell">FUNDAMENTALS OF C PROGRAMMING</td>
+            <td class="slot-cell">COMMUNICATIVE ENGLISH</td>
+            <td class="slot-cell">PHYSICS FOR QUANTUM COMPUTATION</td>
+            <td class="slot-cell">STATISTICS AND NUMERICAL METHODS</td>
+            <td class="slot-cell">FUNDAMENTALS OF C PROGRAMMING</td>
+        </tr>
+        <tr>
+            <td class="time-col">10-12</td>
+            <td class="slot-cell">FREE SLOT</td>
+            <td class="slot-cell">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+            <td class="slot-cell">PRINCIPLES OF CHEMISTRY IN ENGINEERING</td>
+            <td class="slot-cell">FREE SLOT</td>
+            <td class="slot-cell">STATISTICS AND NUMERICAL METHODS</td>
+        </tr>
+        <tr>
+            <td class="time-col">12-1</td>
+            <td colspan="5" class="slot-cell"><b>L U N C H</b></td>
+        </tr>
+        <tr>
+            <td class="time-col">1-3</td>
+            <td class="slot-cell">FREE SLOT</td>
+            <td class="slot-cell">FREE SLOT</td>
+            <td class="slot-cell">COMMUNICATIVE ENGLISH</td>
+            <td class="slot-cell">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+            <td class="slot-cell">SOFT SKILLS</td>
+        </tr>
+        <tr>
+            <td class="time-col">3-5</td>
+            <td class="slot-cell">STATISTICS AND NUMERICAL METHODS</td>
+            <td class="slot-cell">FREE SLOT</td>
+            <td class="slot-cell">FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+            <td class="slot-cell">PHYSICS FOR QUANTUM COMPUTATION</td>
+            <td class="slot-cell">PRINCIPLES OF CHEMISTRY IN ENGINEERING</td>
+        </tr>
+    </table>
+
+    <!-- கீழே உள்ள Subject Code & Subject Name அட்டவணை -->
+    <table class="subject-table">
+        <tr>
+            <th>S. No.</th>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>19AI414</td>
+            <td>Fundamentals of Web Application Development (FWAD)</td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>19AI304</td>
+            <td>FUNDAMENTALS OF C PROGRAMMING (C PROGRAM)</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>19SH414</td>
+            <td>PHYSICS FOR QUANTUM COMPUTATION (PHY)</td>
+        </tr>
+        <tr>
+            <td>4.</td>
+            <td>19CY205</td>
+            <td>Principles of Chemistry in Engineering (CHE)</td>
+        </tr>
+        <tr>
+            <td>5.</td>
+            <td>19MA211</td>
+            <td>STATISTICS AND NUMERICAL METHODS (MAT)</td>
+        </tr>
+        <tr>
+            <td>6.</td>
+            <td>19EY701</td>
+            <td>Soft Skills (SS)</td>
+        </tr>
+    </table>
+
+</body>
+</html>
