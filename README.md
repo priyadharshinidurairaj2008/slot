@@ -32,7 +32,7 @@ Run the Django development server and verify the webpage output in the browser.
 
 ## Program
 
-### `timetable.html`
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
