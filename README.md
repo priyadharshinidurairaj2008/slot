@@ -71,7 +71,7 @@ Run the Django development server and verify the webpage output in the browser.
         </div>
     </div>
 
-    <h3>SLOT TIME TABLE - உங்கள் பெயர் (Register Number)</h3>
+    <h3>SLOT TIME TABLE </h3>
 
     <table>
         <tr class="header-row">
